@@ -1,0 +1,22 @@
+# Ignore the virtual environment
+.venv/
+venv/
+env/
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore IDE settings
+.idea/
+.vscode/
+
+# Ignore AWS CLI distribution and zip files
+aws/
+*.zip
+
+# Ignore OS files
+.DS_Store
+
+# Ignore .env file
+.env
